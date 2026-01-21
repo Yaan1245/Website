@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tour Packages – BlueWave Tours & Travels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#ffffff;
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  background:#004d66;
+  padding:12px 0;
+  text-align:center;
+}
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{
+  color:#ff9800;
+  border-bottom:2px solid #ff9800;
+  padding-bottom:5px;
+}
+
+/* HEADER */
+header{
+  background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')
+  no-repeat center/cover;
+  height:50vh;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+header h1{
+  font-size:3rem;
+  text-shadow:2px 2px 5px #000;
+}
+
+/* SECTION */
+section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:navy;
+  font-size:2.2rem;
+}
+h2::after{
+  content:"";
+  width:80px;
+  height:3px;
+  background:#ff9800;
+  display:block;
+  margin:10px auto 0;
+}
+
+/* PACKAGES GRID */
+.packages{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#f4f4f4;
+  padding:20px;
+  border-radius:8px;
+  text-align:center;
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+.card a{
+  text-decoration:none;
+  color:black;
+}
+
+/* FOOTER */
+footer{
+  background:#004d66;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+.back-home{
+  text-align:center;
+  margin:40px 0;
+}
+.back-home a{
+  display:inline-block;
+  background:#ff9800;
+  color:white;
+  padding:12px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+.back-home a:hover{
+  background:#e68900;
+  transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="site1.html">Home</a> 
+  <a href="services.html">Services</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+  <h1>Our Tour Packages</h1>
+</header>
+
+<!-- PACKAGES -->
+<section>
+  <h2>Popular Packages</h2>
+
+  <div class="packages">
+
+    <div class="card">
+      <a href="goa.html">
+        <img src="goa1.jpg">
+        <h3>Goa Beach Tour</h3>
+        <p>3N / 4D – Sun, sand & nightlife</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="maldives.html">
+        <img src="maldives1.jpg">
+        <h3>Maldives</h3>
+        <p>4N / 5D – Exotic islands & coral beaches</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="andaman.html">
+        <img src="andaman1.jpg">
+        <h3>Andaman Islands</h3>
+        <p>3N / 4D – Tropical paradise</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="kerala.html">
+        <img src="kerala1.jpg">
+        <h3>Kerala Backwaters</h3>
+        <p>3N / 4D – Nature & houseboats</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="dubai.html">
+        <img src="dubai1.jpg">
+        <h3>Dubai Tour</h3>
+        <p>5N / 6D – Luxury & nightlife</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="bali.html">
+        <img src="bali1.jpg">
+        <h3>Bali Vacation</h3>
+        <p>4N / 5D – Beaches & culture</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="manali.html">
+        <img src="manali1.jpg">
+        <h3>Manali Adventure</h3>
+        <p>5N / 6D – Mountains & snow</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="jaipur.html">
+        <img src="jaipur1.jpg">
+        <h3>Jaipur Heritage</h3>
+        <p>3N / 4D – Royal Rajasthan</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="kashmir.html">
+        <img src="kashmir1.jpg">
+        <h3>Kashmir Paradise</h3>
+        <p>6N / 7D – Heaven on Earth</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="singapore.html">
+        <img src="singapore1.jpg">
+        <h3>Singapore Tour</h3>
+        <p>5N / 6D – Modern city vibes</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="paris.html">
+        <img src="paris1.jpg">
+        <h3>Paris City Tour</h3>
+        <p>4N / 5D – Romance & art</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="thailand.html">
+        <img src="thailand1.jpg">
+        <h3>Thailand Escape</h3>
+        <p>5N / 6D – Beaches & nightlife</p>
+      </a>
+    </div>
+
+  </div>
+<div class="back-home">
+  <a href="site1.html">⬅ Back to Home</a>
+</div>
+
+</section>
+
+<footer>
+  <p>© 2026 BlueWave Tours & Travels. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BlueWave Tours & Travels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+  position:sticky;
+  top:0;
+  background:#004d66;
+  padding:14px;
+  text-align:center;
+  z-index:1000;
+}
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{ color:#ff9800; }
+
+/* SECTIONS */
+section{
+  padding:70px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+h1,h2{ color:darkred; text-align:center; }
+
+/* HERO */
+#home{
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url("andaman1.jpg") center/cover;
+  color:white;
+  height:80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+#home h1{ font-size:3rem; }
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.gallery img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+  background:#004d66;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#andaman">Andaman</a>
+  <a href="#bali">Bali</a>
+  <a href="#dubai">Dubai</a>
+  <a href="#goa">Goa</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div>
+    <h1>BlueWave Tours & Travels</h1>
+    <p>Your Trusted Travel Partner</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p><b>BlueWave Tours & Travels</b> provides premium travel experiences across India and international destinations. We specialize in family trips, honeymoon tours, and customized holiday packages.</p>
+</section>
+
+<!-- ANDAMAN -->
+<section id="andaman">
+  <h2>Andaman Islands</h2>
+  <p>Tropical paradise with crystal-clear waters and scuba diving.</p>
+  <div class="gallery">
+    <img src="andaman1.jpg">
+    <img src="andaman2.jpg">
+    <img src="andaman3.jpg">
+  </div>
+</section>
+
+<!-- BALI -->
+<section id="bali">
+  <h2>Bali</h2>
+  <p>Island of temples, beaches, and beautiful sunsets.</p>
+  <div class="gallery">
+    <img src="bali1.jpg">
+    <img src="bali2.jpg">
+    <img src="bali3.jpg">
+  </div>
+</section>
+
+<!-- DUBAI -->
+<section id="dubai">
+  <h2>Dubai</h2>
+  <p>Luxury city with modern skyline and desert safari.</p>
+  <div class="gallery">
+    <img src="dubai1.jpg">
+    <img src="dubai2.jpg">
+    <img src="dubai3.jpg">
+  </div>
+</section>
+
+<!-- GOA -->
+<section id="goa">
+  <h2>Goa</h2>
+  <p>Beaches, nightlife & water sports.</p>
+  <div class="gallery">
+    <img src="goa1.jpg">
+    <img src="goa2.jpg">
+    <img src="goa3.jpg">
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Phone: 9168937776</p>
+  <p>📍 Location: India</p>
+  <p>
+    <a href="https://wa.me/919168937776" target="_blank"
+       style="background:#25D366;color:white;padding:12px 25px;
+       text-decoration:none;border-radius:30px;">
+       Chat on WhatsApp
+    </a>
+  </p>
+</section>
+
+<footer>
+  © 2026 BlueWave Tours & Travels
+</footer>
+
+</body>
+</html>

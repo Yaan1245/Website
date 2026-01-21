@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Booking | BlueWave Tours & Travels</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#ffffff;
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  background:#004d66;
+  padding:15px 0;
+  text-align:center;
+}
+nav a{
+  color:#fff;
+  margin:0 18px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{
+  color:#ff9800;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat;
+  height:70vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:800px;
+}
+.hero h1{
+  font-size:3.3rem;
+}
+.hero p{
+  font-size:1.3rem;
+  margin:15px 0 25px;
+}
+.hero a{
+  background:linear-gradient(45deg,#ff9800,#ff5722);
+  color:#fff;
+  padding:14px 32px;
+  border-radius:30px;
+  text-decoration:none;
+  font-size:1.1rem;
+  box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* SECTION */
+section{
+  padding:70px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+h2{
+  text-align:center;
+  color:navy;
+  font-size:2.6rem;
+  margin-bottom:50px;
+}
+h2::after{
+  content:"";
+  width:90px;
+  height:4px;
+  background:#ff9800;
+  display:block;
+  margin:12px auto 0;
+  border-radius:10px;
+}
+
+/* GRID – PERFECT ALIGNMENT */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+  gap:30px;
+}
+
+/* HOTEL CARD */
+.hotel-card{
+  background:#f5f5f5;
+  border-radius:16px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  transition:all .35s ease;
+}
+.hotel-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 18px 35px rgba(0,0,0,0.25);
+}
+
+/* IMAGE FIX */
+.hotel-card img{
+  width:100%;
+  height:220px;           /* SAME HEIGHT FOR ALL */
+  object-fit:cover;       /* NO DISTORTION */
+  display:block;
+}
+
+/* CONTENT */
+.hotel-info{
+  padding:22px;
+  flex-grow:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.hotel-info h3{
+  color:#004d66;
+  margin-bottom:8px;
+}
+.hotel-info p{
+  margin:4px 0;
+  font-size:0.95rem;
+}
+
+/* TRUST */
+.trust{
+  background:#004d66;
+  color:#fff;
+  padding:55px 20px;
+  text-align:center;
+}
+.trust span{
+  display:inline-block;
+  margin:15px 22px;
+  font-size:1.1rem;
+}
+
+/* CTA */
+.cta{
+  text-align:center;
+  margin-top:50px;
+}
+.cta a{
+  display:inline-block;
+  margin:12px;
+  padding:14px 34px;
+  border-radius:30px;
+  font-weight:bold;
+  text-decoration:none;
+}
+.home-btn{
+  background:#004d66;
+  color:#fff;
+}
+.whatsapp-btn{
+  background:#25D366;
+  color:#fff;
+}
+
+/* FLOAT WHATSAPP */
+.whatsapp-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:55px;
+  height:55px;
+  background:#25D366;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:28px;
+  text-decoration:none;
+  box-shadow:0 6px 18px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="site1.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</nav>
+<div class="hero">
+  <div class="hero-content">
+    <h1>Hotel Booking Services</h1>
+    <p>Luxury • Budget • Honeymoon • Family Stays</p>
+    <a href="https://wa.me/919168937776">Book Hotels on WhatsApp</a>
+  </div>
+</div>
+
+<section>
+<h2>Hotels Across Top Destinations</h2>
+
+<div class="grid">
+
+<!-- 1 Goa -->
+<div class="hotel-card">
+<img src="goa1.jpg">
+<div class="hotel-info">
+<h3>Goa – Taj Beach Resort</h3>
+<p>📍 Baga Beach</p>
+<p>⭐ Luxury Beachfront Hotel</p>
+</div>
+</div>
+
+<!-- 2 Maldives -->
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<div class="hotel-info">
+<h3>Maldives – Water Villa Resort</h3>
+<p>📍 Private Island</p>
+<p>⭐ Overwater Villas</p>
+</div>
+</div>
+
+<!-- 3 Andaman -->
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<div class="hotel-info">
+<h3>Andaman – Sea View Resort</h3>
+<p>📍 Havelock Island</p>
+<p>⭐ Beachside Nature Stay</p>
+</div>
+</div>
+
+<!-- 4 Kerala -->
+<div class="hotel-card">
+<img src="kerala1.jpg">
+<div class="hotel-info">
+<h3>Kerala – Backwater Resort</h3>
+<p>📍 Alleppey</p>
+<p>⭐ Lake View Stay</p>
+</div>
+</div>
+
+<!-- 5 Bali -->
+<div class="hotel-card">
+<img src="bali1.jpg">
+<div class="hotel-info">
+<h3>Bali – Private Pool Villa</h3>
+<p>📍 Kuta</p>
+<p>⭐ Honeymoon Luxury</p>
+</div>
+</div>
+
+<!-- 6 Thailand -->
+<div class="hotel-card">
+<img src="thailand1.jpg">
+<div class="hotel-info">
+<h3>Thailand – Island Resort</h3>
+<p>📍 Phuket</p>
+<p>⭐ Beach & Nightlife</p>
+</div>
+</div>
+
+<!-- 7 Singapore -->
+<div class="hotel-card">
+<img src="singapore1.jpg">
+<div class="hotel-info">
+<h3>Singapore – Marina Bay Hotel</h3>
+<p>📍 Marina Bay</p>
+<p>⭐ Skyline Luxury</p>
+</div>
+</div>
+
+<!-- 8 Dubai -->
+<div class="hotel-card">
+<img src="dubai1.jpg">
+<div class="hotel-info">
+<h3>Dubai – Burj View Hotel</h3>
+<p>📍 Downtown Dubai</p>
+<p>⭐ Premium City Stay</p>
+</div>
+</div>
+
+<!-- 9 Paris -->
+<div class="hotel-card">
+<img src="paris1.jpg">
+<div class="hotel-info">
+<h3>Paris – Eiffel View Hotel</h3>
+<p>📍 Central Paris</p>
+<p>⭐ Romantic Boutique</p>
+</div>
+</div>
+
+<!-- 10 Kashmir -->
+<div class="hotel-card">
+<img src="kashmir1.jpg">
+<div class="hotel-info">
+<h3>Kashmir – Dal Lake Houseboat</h3>
+<p>📍 Srinagar</p>
+<p>⭐ Scenic Lake Stay</p>
+</div>
+</div>
+
+<!-- 11 Manali -->
+<div class="hotel-card">
+<img src="manali1.jpg">
+<div class="hotel-info">
+<h3>Manali – Mountain View Hotel</h3>
+<p>📍 Mall Road</p>
+<p>⭐ Snow & Valley Views</p>
+</div>
+</div>
+
+<!-- 12 Jaipur -->
+<div class="hotel-card">
+<img src="jaipur1.jpg">
+<div class="hotel-info">
+<h3>Jaipur – Heritage Palace Hotel</h3>
+<p>📍 Pink City</p>
+<p>⭐ Royal Rajasthani Stay</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<div class="trust">
+  <span>🏨 500+ Verified Hotels</span>
+  <span>⭐ Luxury & Budget Options</span>
+  <span>💰 Best Price Guarantee</span>
+  <span>📞 24/7 Support</span>
+</div>
+
+<section>
+<div class="cta">
+  <a href="site1.html" class="home-btn">⬅ Back to Home</a>
+  <a href="https://wa.me/919168937776" class="whatsapp-btn">💬 Book Hotels Now</a>
+</div>
+</section>
+
+<a href="https://wa.me/919168937776" class="whatsapp-float">💬</a>
+
+</body>
+</html>

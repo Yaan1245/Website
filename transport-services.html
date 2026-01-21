@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transport Services – BlueWave Tours & Travels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f6f8;
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  background:#004d66;
+  padding:14px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{
+  color:#ff9800;
+}
+
+/* HERO */
+.hero{
+  background:url('https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=1600') no-repeat center/cover;
+  height:60vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+.hero h1{
+  font-size:3rem;
+  background:rgba(0,0,0,0.6);
+  padding:20px 30px;
+  border-radius:10px;
+}
+
+/* SECTION */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+section h2{
+  text-align:center;
+  color:#004d66;
+  font-size:2.4rem;
+  margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:30px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+}
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+.card .content{
+  padding:20px;
+}
+.card h3{
+  color:#004d66;
+  margin-bottom:10px;
+}
+.card p{
+  color:#555;
+}
+
+/* STRIP */
+.strip{
+  background:#004d66;
+  color:white;
+  padding:40px 20px;
+  text-align:center;
+}
+.strip h2{
+  color:white;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  background:#00394d;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="site1.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Reliable Transport Services Worldwide</h1>
+</div>
+
+<!-- TRANSPORT OPTIONS -->
+<section>
+  <h2>Our Transport Solutions</h2>
+
+  <div class="grid">
+
+    <!-- Flights -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05">
+      <div class="content">
+        <h3>✈️ Flight Bookings</h3>
+        <p>Domestic & international flight bookings with best fares and smooth travel experience.</p>
+      </div>
+    </div>
+
+    <!-- Cars -->
+    <div class="card">
+      <img src="car.webp">
+      <div class="content">
+        <h3>🚗 Cab & Car Rentals</h3>
+        <p>Luxury, budget, self-drive & chauffeur-driven cars for all destinations.</p>
+      </div>
+    </div>
+
+    <!-- Trains -->
+    <div class="card">
+      <img src="train.jpg">
+      <div class="content">
+        <h3>🚆 Train Reservations</h3>
+        <p>Confirmed rail tickets, group bookings & luxury train journeys.</p>
+      </div>
+    </div>
+
+    <!-- Buses -->
+    <div class="card">
+      <img src="bus.webp">
+      <div class="content">
+        <h3>🚌 Bus Services</h3>
+        <p>Volvo, sleeper & luxury buses for tours, groups & long-distance travel.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<div class="strip">
+  <h2>Why Choose BlueWave Transport?</h2>
+  <p>
+    ✔ Best Price Guarantee &nbsp; ✔ Safe & Comfortable &nbsp;
+    ✔ 24×7 Support &nbsp; ✔ On-Time Service
+  </p>
+</div>
+
+<!-- COVERAGE -->
+<section>
+  <h2>Destinations We Cover</h2>
+  <p style="text-align:center; font-size:1.1rem;">
+    Goa • Kerala • Kashmir • Manali • Jaipur • Dubai • Maldives • Bali • Thailand • Singapore • Paris • Andaman
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 BlueWave Tours & Travels | Travel Smart • Travel Safe</p>
+</footer>
+
+</body>
+</html>

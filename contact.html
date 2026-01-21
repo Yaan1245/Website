@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact – BlueWave</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+}
+
+nav {
+    background:#004d66;
+    padding:12px;
+    text-align:center;
+}
+nav a {
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover { color:#ff9800; }
+
+.container {
+    max-width:600px;
+    margin:50px auto;
+    background:white;
+    padding:35px 30px;
+    border-radius:12px;
+    box-shadow:0 6px 25px rgba(0,0,0,0.15);
+}
+
+h2 {
+    font-family: 'Great Vibes', cursive;
+    text-align:center;
+    font-size:50px;
+    margin-bottom:30px;
+    color:#004d66;
+    text-shadow:1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.input-group {
+    display:flex;
+    align-items:center;
+    margin:12px 0;
+}
+
+.input-group span {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#e9f0ff;
+    color:#004d66;
+    font-size:18px;
+    width:40px;
+    height:40px;
+    border-radius:6px 0 0 6px;
+    border:1px solid #ccc;
+    border-right:none;
+}
+
+input, textarea {
+    flex:1;
+    padding:10px 12px;
+    font-size:14px;
+    border:1px solid #ccc;
+    border-radius:0 6px 6px 0;
+    outline:none;
+    height:40px;
+}
+
+textarea {
+    resize:vertical;
+    min-height:70px;
+}
+
+input:focus, textarea:focus { border-color:#004d66; }
+
+button {
+    background:#ff9800;
+    color:white;
+    padding:12px;
+    border:none;
+    width:100%;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:15px;
+    transition:0.3s;
+}
+button:hover { background:#e68900; transform:scale(1.02); }
+
+.back-home {
+    text-align:center;
+    margin:35px 0;
+}
+.back-home a {
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    padding:10px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+.back-home a:hover { background:#e68900; transform:scale(1.05); }
+
+.radio-group {
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin:10px 0;
+}
+.radio-group label { font-weight:500; }
+
+#packageDetailsGroup { display:none; }
+
+.section-title {
+    font-weight:bold;
+    margin:15px 0 5px 0;
+    font-size:15px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="site1.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="packages.html">Packages</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Contact Us</h2>
+
+    <div class="input-group"><span>👤</span><input id="name" placeholder="Your Name"></div>
+    <div class="input-group"><span>📍</span><input id="city" placeholder="City / Place / Distance"></div>
+    <div class="input-group"><span>📞</span><input id="phone" placeholder="Phone Number"></div>
+    <div class="input-group"><span>✉️</span><input id="email" placeholder="Email Address"></div>
+    <div class="input-group"><span>🏠</span><input id="address" placeholder="Full Address"></div>
+    <div class="input-group"><span>👥</span><input id="members" type="number" placeholder="Number of Members"></div>
+
+    <div class="section-title">Do you want package details? 📦</div>
+    <div class="radio-group">
+        <label><input type="radio" name="package" value="Yes" onclick="togglePackageDetails(true)"> Yes</label>
+        <label><input type="radio" name="package" value="No" onclick="togglePackageDetails(false)" checked> No</label>
+    </div>
+
+    <div class="input-group" id="packageDetailsGroup">
+        <span>🗺️</span>
+        <input id="packagePlaces" placeholder="Which places/packages are you interested in?">
+    </div>
+
+    <div class="input-group"><span>💬</span><textarea id="message" placeholder="Your Message"></textarea></div>
+
+    <button onclick="sendWhatsApp()">Send Enquiry via WhatsApp</button>
+</div>
+
+<div class="back-home">
+    <a href="site1.html">⬅ Back to Home</a>
+</div>
+
+<script>
+function togglePackageDetails(show){
+    document.getElementById("packageDetailsGroup").style.display = show ? "flex" : "none";
+}
+
+function sendWhatsApp(){
+    var number = "919168937776";
+    var name = document.getElementById("name")?.value || "No Name";
+    var phone = document.getElementById("phone")?.value || "No Phone";
+    var email = document.getElementById("email")?.value || "No Email";
+    var city = document.getElementById("city")?.value || "No City";
+    var address = document.getElementById("address")?.value || "No Address";
+    var members = document.getElementById("members")?.value || "Not specified";
+
+    var packageRadios = document.getElementsByName("package");
+    var packageValue = "No";
+    for(var i=0;i<packageRadios.length;i++){
+        if(packageRadios[i].checked){ packageValue = packageRadios[i].value; }
+    }
+
+    var packagePlaces = document.getElementById("packagePlaces")?.value || "Not specified";
+    var message = document.getElementById("message")?.value || "No Message";
+
+    var text = "Hello! I am " + name + " (" + phone + ").\n" +
+               "Email: " + email + "\n" +
+               "City/Distance: " + city + "\n" +
+               "Address: " + address + "\n" +
+               "Members: " + members + "\n" +
+               "Want Package Details?: " + packageValue + "\n" +
+               "Package/Places: " + packagePlaces + "\n" +
+               "Message: " + message;
+
+    var url = "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>

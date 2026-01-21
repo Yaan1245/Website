@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beach Holidays | BlueWave Tours</title>
+
+<style>
+*{
+  margin:0; padding:0; box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#fff;
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  background:#004d66;
+  padding:15px;
+  text-align:center;
+}
+nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{ color:#ff9800; }
+
+/* HERO */
+.hero{
+  position:relative;
+  background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover;
+  height:70vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+.hero h1{
+  font-size:3.2rem;
+}
+.hero p{
+  font-size:1.3rem;
+  margin:15px 0;
+}
+.hero a{
+  display:inline-block;
+  background:linear-gradient(45deg,#ff9800,#ff5722);
+  color:white;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+.hero a:hover{ transform:scale(1.05); }
+
+/* SECTION */
+section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+h2{
+  text-align:center;
+  color:navy;
+  margin-bottom:40px;
+  font-size:2.4rem;
+}
+h2::after{
+  content:"";
+  width:80px;
+  height:4px;
+  background:#ff9800;
+  display:block;
+  margin:10px auto;
+  border-radius:10px;
+}
+
+/* CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.card{
+  background:#f4f4f4;
+  border-radius:12px;
+  overflow:hidden;
+  transition:all .3s ease;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+.card-content{
+  padding:20px;
+}
+.card-content h3{
+  color:#004d66;
+}
+.card-content p{
+  margin:10px 0;
+}
+
+/* TRUST */
+.trust{
+  background:#004d66;
+  color:white;
+  padding:40px 20px;
+  text-align:center;
+}
+.trust span{
+  display:inline-block;
+  margin:15px;
+  font-size:1.1rem;
+}
+
+/* TESTIMONIALS */
+.testimonial{
+  background:#f9f9f9;
+  padding:25px;
+  border-left:5px solid #ff9800;
+  margin:20px 0;
+}
+
+/* FOOTER BUTTONS */
+.actions{
+  text-align:center;
+  margin-top:40px;
+}
+.actions a{
+  display:inline-block;
+  margin:10px;
+  padding:12px 25px;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.home-btn{
+  background:#004d66;
+  color:white;
+}
+.whatsapp-btn{
+  background:#25D366;
+  color:white;
+}
+
+/* FLOAT WHATSAPP */
+.whatsapp-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  color:white;
+  font-size:28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="site1.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Dream Beach Holidays</h1>
+    <p>Relax • Explore • Create Memories</p>
+    <a href="https://wa.me/919168937776">Book on WhatsApp</a>
+  </div>
+</div>
+
+<section>
+<h2>Top Beach Destinations</h2>
+
+<div class="grid">
+
+  <!-- Goa -->
+  <div class="card">
+    <img src="goa1.jpg">
+    <div class="card-content">
+      <h3>Goa</h3>
+      <p>Beaches, nightlife & water sports</p>
+      <p><b>3N / 4D</b></p>
+    </div>
+  </div>
+
+  <!-- Maldives -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+    <div class="card-content">
+      <h3>Maldives</h3>
+      <p>Luxury water villas & coral reefs</p>
+      <p><b>4N / 5D</b></p>
+    </div>
+  </div>
+
+  <!-- Andaman -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+    <div class="card-content">
+      <h3>Andaman Islands</h3>
+      <p>Scuba diving & peaceful beaches</p>
+      <p><b>3N / 4D</b></p>
+    </div>
+  </div>
+
+  <!-- Kerala -->
+  <div class="card">
+    <img src="kerala1.jpg">
+    <div class="card-content">
+      <h3>Kerala</h3>
+      <p>Backwaters, beaches & nature</p>
+      <p><b>3N / 4D</b></p>
+    </div>
+  </div>
+
+  <!-- Bali -->
+  <div class="card">
+    <img src="bali1.jpg">
+    <div class="card-content">
+      <h3>Bali</h3>
+      <p>Island culture & sunset beaches</p>
+      <p><b>4N / 5D</b></p>
+    </div>
+  </div>
+
+  <!-- Thailand -->
+  <div class="card">
+    <img src="thailand1.jpg">
+    <div class="card-content">
+      <h3>Thailand</h3>
+      <p>Island hopping & nightlife</p>
+      <p><b>5N / 6D</b></p>
+    </div>
+  </div>
+
+  <!-- Singapore -->
+  <div class="card">
+    <img src="singapore1.jpg">
+    <div class="card-content">
+      <h3>Singapore</h3>
+      <p>Luxury city & island vibes</p>
+      <p><b>5N / 6D</b></p>
+    </div>
+  </div>
+
+  <!-- Dubai -->
+  <div class="card">
+    <img src="dubai1.jpg">
+    <div class="card-content">
+      <h3>Dubai</h3>
+      <p>Beaches, shopping & skyline</p>
+      <p><b>5N / 6D</b></p>
+    </div>
+  </div>
+
+  <!-- Paris -->
+  <div class="card">
+    <img src="paris1.jpg">
+    <div class="card-content">
+      <h3>Paris</h3>
+      <p>Romantic city & iconic landmarks</p>
+      <p><b>4N / 5D</b></p>
+    </div>
+  </div>
+
+  <!-- Kashmir -->
+  <div class="card">
+    <img src="kashmir1.jpg">
+    <div class="card-content">
+      <h3>Kashmir</h3>
+      <p>Lakes, valleys & snow views</p>
+      <p><b>6N / 7D</b></p>
+    </div>
+  </div>
+
+  <!-- Manali -->
+  <div class="card">
+    <img src="manali1.jpg">
+    <div class="card-content">
+      <h3>Manali</h3>
+      <p>Mountains, snow & adventure</p>
+      <p><b>5N / 6D</b></p>
+    </div>
+  </div>
+
+  <!-- Jaipur -->
+  <div class="card">
+    <img src="jaipur1.jpg">
+    <div class="card-content">
+      <h3>Jaipur</h3>
+      <p>Royal palaces & heritage</p>
+      <p><b>3N / 4D</b></p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+ </div>
+</div>
+
+</div>
+</section>
+
+<div class="trust">
+  <span>⭐ 10+ Years Experience</span>
+  <span>👨‍👩‍👧 5000+ Happy Travelers</span>
+  <span>💰 Best Price Guarantee</span>
+  <span>📞 24/7 Support</span>
+</div>
+
+<section>
+<h2>What Our Customers Say</h2>
+
+<div class="testimonial">
+  “BlueWave planned our Goa trip perfectly. Hotels, transport, everything was smooth!” ⭐⭐⭐⭐⭐
+</div>
+
+<div class="testimonial">
+  “Our Maldives honeymoon was a dream come true. Highly recommended!” ⭐⭐⭐⭐⭐
+</div>
+
+<div class="actions">
+  <a href="site1.html" class="home-btn">⬅ Back to Home</a>
+  <a href="https://wa.me/919168937776" class="whatsapp-btn">💬 Chat on WhatsApp</a>
+</div>
+</section>
+
+<!-- BACK TO HOME -->
+<div class="back-home">
+  <a href="site1.html">⬅ Back to Home</a>
+</div>
+
+
+<a href="https://wa.me/919168937776" class="whatsapp-float">💬</a>
+
+</body>
+</html>
